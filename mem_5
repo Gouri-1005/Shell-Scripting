@@ -1,0 +1,5 @@
+#!/bin/bash
+
+echo "Top 5 Memory Consuming processes: "
+ps -eo pid,%mem,cmd --sort=-%mem | head -n 6
+

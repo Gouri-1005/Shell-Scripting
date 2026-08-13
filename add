@@ -1,0 +1,10 @@
+#!/bin/bash
+
+read -p "Enter first number: " first
+read -p "Enter second number: " second
+
+sum=$((first + second))
+
+echo "Sum = $sum"
+
+

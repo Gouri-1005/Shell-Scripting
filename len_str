@@ -1,0 +1,12 @@
+#!/bin/bash
+
+str="Shell Scripting"
+echo "Original String: $str"
+echo "Uppercase String: ${str^^}"
+echo "Lowercase String: ${str,,}"
+
+#echo "length: ${#str}"
+#echo "Substring: ${str:0:5}"
+
+
+

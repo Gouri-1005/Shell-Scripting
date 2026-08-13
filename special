@@ -1,0 +1,11 @@
+#!/bin/bash
+
+
+echo "Script Name: " $0
+echo "First Element: " $1
+echo "Second Element: " $2
+echo "All the arguments: " $@
+echo "Total Arguments: "$#
+echo "Exit Status: " $?
+echo "Process ID: "$$
+

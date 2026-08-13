@@ -1,0 +1,17 @@
+#!/bin/bash
+
+Array=("Apple" "Mango" "Banana")
+echo 'Using "${Array[*]}"'
+for item in "${Array[*]}"
+do
+	echo "$item"
+done
+
+echo 
+
+echo 'Using "${Array[@]}"'
+for item in "${Array[@]}"
+do
+	echo "$item"
+done
+

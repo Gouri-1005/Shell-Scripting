@@ -1,0 +1,8 @@
+#!/bin/bash
+
+array(){
+read -p "Enter the elements for the array:" -a arr
+echo "Number of elements are: ${#arr[@]}"
+}
+
+array

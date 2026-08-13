@@ -1,0 +1,12 @@
+#!/bin/bash
+
+#zenity --info --title="Welcome" --text="Hello! This is a Zenity GUI Window."
+
+details=$(zenity --forms \
+	--title="Student Information" \
+	--text="Enter your details" \
+	--add-entry="Name" \
+	--add-entry="Age" \
+	--add-entry="Department" )
+
+echo "$details"

@@ -1,0 +1,51 @@
+#!/bin/bash
+
+fruits=("Grapes" "Apple" "Mango" "Banana" "Orange")
+
+echo "Array: ${fruits[@]}"
+
+unset fruits[1]
+echo "Updated array: ${fruits[@]}"
+
+#echo "Second Element: ${fruits[1]}"
+#
+
+
+
+
+#
+#echo "Original Array: ${fruits[@]}"
+#unset fruits[1]
+#echo "New Array after deletion: ${fruits[@]}"
+
+
+#fruits+=("Strawberry")
+#echo "Updated Array: ${fruits[@]}"
+
+#
+#echo "Original Array:"
+#printf "%s\n" "${fruits[@]}"
+#
+#echo 
+#
+#echo "Sorted Array:"
+#printf "%s\n" "${fruits[@]}" | sort
+#
+
+
+
+
+
+
+#echo "Old Array: ${fruits[@]}"
+
+#fruits[1]="Pineapple"
+
+#echo "New Array: ${fruits[@]}"
+
+
+
+#echo "Array Elements: ${fruits[@]}"
+
+#echo "Third Element: ${fruits[2]}"
+

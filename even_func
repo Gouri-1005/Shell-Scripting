@@ -1,0 +1,15 @@
+#!/bin/bash
+
+even (){
+	for num in "$@"
+	do
+		if (( num %2 == 0))
+		then
+			echo "$num"
+		fi
+		done
+}
+numbers=(10 15 22 31 40 55 68)
+echo "Original Array : ${numbers[@]}"
+even=($(even "${numbers[@]}"))
+echo "Even Numbers: ${even[@]}"

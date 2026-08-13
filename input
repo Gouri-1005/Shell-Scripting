@@ -1,0 +1,5 @@
+#!/bin/bash
+
+read -p "Write Something: " var
+
+echo $var

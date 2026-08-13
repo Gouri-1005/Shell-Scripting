@@ -1,0 +1,21 @@
+#!/bin/bash
+
+arr=("Linux" "Bash" "OpenROAD")
+echo "${arr[*]}"
+
+
+
+
+
+
+
+#name="Shell Scripting"
+#
+##substring
+#echo ${name:0:5}
+#
+##convert to uppercase
+#echo ${name^^}
+
+
+

@@ -1,0 +1,5 @@
+#!/bin/bash
+echo "Script Started"
+echo "Current Date: $(date)"
+echo "Current User: $(whoami)"
+echo "Script Finished"

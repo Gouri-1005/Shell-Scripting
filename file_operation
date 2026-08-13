@@ -1,0 +1,31 @@
+#!/bin/bash
+
+#create a file
+touch data.txt
+
+#write into a file
+echo "Hello World!" > data.txt
+
+#append a file
+echo "Welcome!" >> data.txt
+
+#read a file
+#cat data.txt
+#
+##read line by line
+#while read line
+#do 
+#	echo "$line"
+#done < data.txt
+
+#count number of line
+wc -l data.txt
+
+#copy a file
+cp data.txt backup.txt
+
+#rename a file
+#mv data.txt file.txt
+
+#delete a file
+#rm file.txt

@@ -1,0 +1,10 @@
+#!/bin/bash
+
+str="Linux123"
+
+if [[ $str =~ [0-9] ]]
+then
+	echo "Digits found"
+fi
+
+

@@ -1,0 +1,5 @@
+#!/bin/bash
+
+echo "Please wait.."
+sleep 2
+echo "Welcome to Shell Scripting!"

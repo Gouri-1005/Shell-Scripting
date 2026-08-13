@@ -1,0 +1,18 @@
+#!/bin/bash
+
+file() {
+	read -p "Enter files name: " file
+	if [[ -e $file ]]
+	then
+		if [[ -w $file ]]
+		then 	
+			echo "File exists and it is writable"
+		else
+			echo "File exists but it is not writable"
+		fi	
+	else
+		echo "File does not exist"
+	fi
+}
+
+file

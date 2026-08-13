@@ -1,0 +1,16 @@
+#!/bin/bash
+
+a=25
+b=10
+
+echo "a= $a"
+echo "b= $b"
+
+echo
+echo "Sum: $((a+b))"
+echo "Difference: $((a-b))"
+echo "Product: $((a*b))"
+echo "Quotient: $((a/b))"
+echo "Remainder: $((a%b))"
+
+

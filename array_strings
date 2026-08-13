@@ -1,0 +1,11 @@
+#!/bin/bash
+
+Array=("Apple Mango Banana" "Cat Dog Cow" "Linux Shell Bash")
+
+sublist=(${Array[1]})
+
+echo "Second sub-list: ${Array[1]}"
+echo "First element: ${sublist[0]}"
+echo "Second element: ${sublist[1]}"
+echo "Third element: ${sublist[2]}"
+

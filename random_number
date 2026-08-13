@@ -1,0 +1,5 @@
+#!/bin/bash
+
+random=$((RANDOM %100 / 1))
+echo "Random number: $random"
+

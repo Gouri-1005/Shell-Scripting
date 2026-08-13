@@ -1,0 +1,29 @@
+#!/bin/bash
+
+declare -A student
+student[name]="Gouri"
+student[age]=21
+student[college]="Marwadi"
+student[branch]="ICT"
+student[city]="Ahmedabad"
+
+echo "Before removing: "
+echo "${student[@]}"
+
+unset student[branch]
+
+echo 
+echo "After removing: "
+echo "${student[@]}"
+
+#echo "Keys are: ${!student[@]}"
+#echo "Values are: ${student[@]}"
+#echo "Before Update:"
+#echo "City: ${student[city]}"
+#
+#student[city]="Rajkot"
+#echo "After Update:"
+#echo "City: ${student[city]}"
+
+
+

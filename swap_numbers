@@ -1,0 +1,18 @@
+#!/bin/bash
+
+#swap 2 numbers
+
+a=10
+b=20
+echo "Before swapping:"
+echo "a=$a"
+echo "b=$b"
+
+temp=$a
+a=$b
+b=$temp
+
+echo "After swapping:"
+echo "a=$a"
+echo "b=$b"
+

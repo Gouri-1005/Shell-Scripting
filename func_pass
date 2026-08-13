@@ -1,0 +1,25 @@
+#!/bin/bash
+
+check_pass() {
+
+	password=$1
+	if [[ ${#password} -lt 8 ]]
+	then
+		echo "Password is too short"
+	fi
+	if [[ ! $password =~ [0-9] ]]
+	then
+		echo "Password should atleast contain one digit"
+	fi
+	if [[ ! $password =~ [@#\$%\&*!] ]]
+	then
+		echo "Password must contain atleast one special character"
+	fi
+	
+	echo "Strong Password"
+
+}
+
+read -sp "Enter your password: " pass
+echo
+check_pass "$pass"

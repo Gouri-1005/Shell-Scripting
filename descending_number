@@ -1,0 +1,12 @@
+#!/bin/bash
+
+numbers=(45 12 18 90 23 89 67)
+
+echo "Original Array:"
+echo "${numbers[@]}"
+
+sorted=($(printf "%s\n" "${numbers[@]}" | sort -nr))
+
+echo "Sorted Array (Descending):"
+echo "${sorted[@]}"
+

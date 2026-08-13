@@ -1,0 +1,19 @@
+#!/bin/bash
+
+max_numbers(){
+if [ $1 -gt $2 ]
+then
+	echo "Maximum: $1"
+else
+	echo "Maximum: $2"
+fi
+
+}
+
+read -p "Enter first number: " num1
+read -p "Enter second number: " num2
+
+max_numbers "$num1" "$num2
+
+
+"

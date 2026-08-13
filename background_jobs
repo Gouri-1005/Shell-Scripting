@@ -1,0 +1,15 @@
+#!/bin/bash
+
+echo "Starting 5 background jobs..."
+
+sleep 3 &
+sleep 5 &
+sleep 2 &
+sleep 4 &
+sleep 1 &
+
+echo "All jobs are running in the background."
+
+wait
+
+echo "All background jobs have finished."

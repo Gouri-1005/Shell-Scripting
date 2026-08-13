@@ -1,0 +1,8 @@
+#!/bin/bash
+
+square(){
+	echo "Square: $(($1 * $1))"
+}
+
+read -p "Enter a number: " num
+square "$num"

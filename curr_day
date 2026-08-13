@@ -1,0 +1,13 @@
+#!/bin/bash
+
+date=$(date +%A)
+
+if [[ "$day" == "Saturday" || "$day" == "Sunday" ]]
+then
+	echo "Today is a Weekend"
+else
+	echo "Today is a Weekday"
+fi
+
+
+
